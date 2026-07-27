@@ -25,7 +25,7 @@ public class NotebookController {
     }
     private void displayNotes() {
         displayArea.clear();
-        for (Note note : notebook.getNotes()) {
+        for (Note note: notebook.getNotes()) {
             displayArea.appendText("Title: " + note.getTitle() + "\n");
             displayArea.appendText(note.getContent() + "\n");
             displayArea.appendText("------------------------------------------------\n");
